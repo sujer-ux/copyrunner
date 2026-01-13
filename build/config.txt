@@ -1,0 +1,3 @@
+[notify]
+command=msg %username% "[%mode]: %text"
+modes=info;warning;error

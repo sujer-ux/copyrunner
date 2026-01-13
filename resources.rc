@@ -1,0 +1,7 @@
+#include <windows.h>
+
+// Иконка приложения
+IDI_APP_ICON ICON "res/normal.ico"
+
+// Манифест для Windows 10/11
+CREATEPROCESS_MANIFEST_RESOURCE_ID RT_MANIFEST "app.manifest"
